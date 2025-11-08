@@ -1,0 +1,39 @@
+# Node
+node_modules/
+npm-debug.log*
+.env
+.env.local
+.env.*.local
+.DS_Store
+/dist
+/build
+/.parcel-cache
+.cache/
+coverage/
+logs/
+*.log
+yarn-error.log
+pnpm-lock.yaml
+package-lock.json
+# Ignore local IDE/editor folders
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+# Windows
+Thumbs.db
+Desktop.ini
+# macOS
+.DS_Store
+# Misc
+*.pid
+*.seed
+*.pid.lock
+# Ignore ssl certs
+certs/
+# Optional: ignore frontend build output if present
+frontend/dist/
+frontend/build/
+# Allow package-lock to stay (remove above line if you prefer to ignore it)
